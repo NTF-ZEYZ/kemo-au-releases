@@ -1,13 +1,1 @@
-{
-  "version": "1.9.20",
-  "notes": "启动自动检查更新并弹提示；新增 jsDelivr 更新清单通道；更新包改为 arm64 精简包（约 40MB）+ jsDelivr 分片并发下载，显示 MB/s。",
-  "url": "https://github.com/NTF-ZEYZ/kemo-au-releases/releases/download/v1.9.20/KemoAU-1.9.20.apk",
-  "parts": [
-    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/arm64-part0.bin",
-    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/arm64-part1.bin",
-    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/arm64-part2.bin"
-  ],
-  "size": 41896945,
-  "sha256": "acf25e9422eb29bc26485a3a79decf271a64e8cc8ef13562075e852003e901ce",
-  "updated_at": "2027-01-01T08:17:58Z"
-}
+{"version": "1.9.21", "notes": "新增系统通知横幅与振动；WebSocket 实时通知 + 轮询兜底；点击通知直达会话；首次启动请求通知权限。", "url": "https://github.com/NTF-ZEYZ/kemo-au-releases/releases/download/v1.9.21/KemoAU-1.9.21.apk", "parts": ["https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.21/arm64-part0.bin", "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.21/arm64-part1.bin", "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.21/arm64-part2.bin"], "size": 42223574, "sha256": "4d97f30471913e66adc1c0dd75215a31c31e9be623e09c8b751149715caca651", "updated_at": "2027-01-01T09:44:14Z"}
