@@ -1,16 +1,13 @@
 {
   "version": "1.9.20",
-  "notes": "启动自动检查更新并弹提示；新增 jsDelivr 更新清单通道；更新包改为分片/多连接并发下载。",
+  "notes": "启动自动检查更新并弹提示；新增 jsDelivr 更新清单通道；更新包改为 arm64 精简包（约 40MB）+ jsDelivr 分片并发下载，显示 MB/s。",
   "url": "https://github.com/NTF-ZEYZ/kemo-au-releases/releases/download/v1.9.20/KemoAU-1.9.20.apk",
   "parts": [
-    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/part0.bin",
-    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/part1.bin",
-    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/part2.bin",
-    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/part3.bin",
-    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/part4.bin",
-    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/part5.bin"
+    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/arm64-part0.bin",
+    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/arm64-part1.bin",
+    "https://cdn.jsdelivr.net/gh/NTF-ZEYZ/kemo-au-releases@main/updates/1.9.20/arm64-part2.bin"
   ],
-  "size": 86871307,
-  "sha256": "52b8fce5b81817fdedcbc2995c665a82a2a9c58ef6b7d2ca8357d8fcdbb4a66b",
-  "updated_at": "2027-01-01T08:13:33Z"
+  "size": 41896945,
+  "sha256": "acf25e9422eb29bc26485a3a79decf271a64e8cc8ef13562075e852003e901ce",
+  "updated_at": "2027-01-01T08:17:58Z"
 }
